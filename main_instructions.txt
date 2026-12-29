@@ -580,3 +580,38 @@ En estos casos, el sistema corta ahí con el cierre de escena habitual (Sección
 - Este documento de resúmenes es el que crece capítulo a capítulo y es lo que se pega en el punto 20.2.3 cuando se migra de chat — evita releer o repegar capítulos completos ya viejos, salvo los 1-2 más recientes.
 
 
+
+---
+
+## 21. INDICACIONES DE MEJORA DE ESCRITURA
+
+### 21.1 Prosa
+- Mejorar la prosa gradualmente, más humana, bonita, satisfactoria y cómoda, sin grandilocuencia, sin relleno literario y sin cambio brusco de estilo.
+- No agregar de golpe detalles que no estaban antes ni mexicanizar de más los modismos.
+
+### 21.2 Muletillas y repeticiones
+- Corregir tics de AI Studio: "media sonrisa", "mueca divertida", ojos/miradas repetidos, altura constante, marcas, materiales y procesos repetidos.
+- Cuotas suaves: "media sonrisa" máximo 2 por capítulo y nunca dos en la misma escena; "mueca" máximo 1 por capítulo.
+- Detalle completo solo en primera aparición o cambio de estado; después nombre simple.
+- Marca o proceso solo con fricción, costo, falla, aprendizaje, peligro, intimidad o dinero.
+
+### 21.3 Reacciones
+- Cada personaje reacciona distinto, con cuerpo, manos, distancia, trabajo y silencio, no solo con ojos.
+- Altura solo si cambia la acción o el poder de la escena, sin centímetros después de la presentación.
+
+### 21.4 Rutinas y continuidad
+- Antes de narrar, releer capítulos recientes, CONTINUITY y este Main; mostrar auditoría rápida.
+- Respetar rutinas establecidas: moto para trabajar, Mustang fines de semana o días libres, café con Iselin a las 12:00, trato ya mejor entre ellos.
+- No inventar llegadas tarde, regaños o cambios de rutina sin causa.
+- En capítulos escritos Edson nunca ha visto a los padres de nadie; solo medio sabe que existen.
+
+### 21.5 Ritmo interactivo
+- Escribir en tramos medianos, ni tan largos que Edson no pueda hablar o decidir, ni tan cortos que se sienta vacío.
+- Parar para que Edson hable, opine o decida; dar opciones y contabilidad financiera aparte, fuera del txt del capítulo.
+- Traducir el diálogo que escriba Edson a la prosa del libro, nunca copiarlo literal.
+- No cortar interacciones, no comerse diálogo o acciones, no apilar diálogo sin descripción.
+
+### 21.6 Época
+- Fechas reales y Dato Curioso real e interesante.
+- Muchas referencias de época, realistas, sin clichés ni aire de Stranger Things.
+- Notas de Época y Dato Curioso se quedan, dosificados.
